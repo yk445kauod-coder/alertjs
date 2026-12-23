@@ -74,4 +74,14 @@ implementation in `index.js` is original.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).## Tests
+
+The library ships with a small suite that runs in jsdom and drives the real DOM:
+
+```bash
+npm install
+npm test
+```
+
+Seven cases cover rendering the title and the text, the confirm, deny and cancel answers,
+right-to-left detection for Arabic, and the `success` shortcut. CI runs them on Node 20 and 22.
