@@ -1,0 +1,12 @@
+{
+  "name": "al-ert",
+  "version": "5.0.0",
+  "description": "Dependency-free Arabic-first alert, confirm and toast library for the browser",
+  "main": "index.js",
+  "files": ["index.js", "README.md", "Instructions.md", "LICENSE"],
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["alert", "confirm", "toast", "modal", "rtl", "arabic", "sweetalert"],
+  "author": "Yousef Khamis",
+  "license": "MIT",
+  "devDependencies": { "jsdom": "^26.0.0" }
+}
