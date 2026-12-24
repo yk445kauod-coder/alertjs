@@ -1,5 +1,7 @@
 # AlertJS
 
+<p align="center"><img src="brand/banner.svg" alt="AlertJS - dialogs and toasts, no dependencies" width="100%"></p>
+
 Zero-dependency alerts, confirms, prompts and toasts for the browser. One class, `AlErt`,
 no build step, no runtime dependencies.
 

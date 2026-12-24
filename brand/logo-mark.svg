@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AlertJS">
+  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
+  <path d="M64 24 C46 24 38 40 38 58 V74 L28 88 H100 L90 74 V58 C90 40 82 24 64 24 Z"
+      fill="none" stroke="#ef4444" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M52 98 C54 106 74 106 76 98" fill="none" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="94" cy="38" r="8" fill="#fca5a5"/>
+</svg>
