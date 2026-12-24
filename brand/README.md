@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A bell reduced to two curves and a clapper: a notification you can draw with three paths.
+Bespoke construction, drawn for this project only: A bell carrying an exclamation instead of a dot: the alert is the message.
 
 ## Rules
 
